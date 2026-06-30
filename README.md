@@ -8,15 +8,15 @@
 #  Project 1: AI-Powered Resume Ranker
 
 An intelligent recruitment system that automatically analyzes and ranks resumes based on a given job description using Natural Language Processing (NLP) and Machine Learning techniques.
-![GUI](AI powered Resume Ranker/screenshots/image1.png)
-![GUI](AI powered Resume Ranker/screenshots/image2.png)
-![GUI](AI powered Resume Ranker/screenshots/image3.png)
-![GUI](AI powered Resume Ranker/screenshots/image4.png)
-![GUI](AI powered Resume Ranker/screenshots/image5.png)
-![GUI](AI powered Resume Ranker/screenshots/image6.png)
-![GUI](AI powered Resume Ranker/screenshots/image7.png)
-![GUI](AI powered Resume Ranker/screenshots/image8.png)
-![GUI](AI powered Resume Ranker/screenshots/image9.png)
+![GUI](AI%20powered%20Resume%20Ranker/screenshots/image1.png)
+![GUI](AI%20powered%20Resume%20Ranker/screenshots/image2.png)
+![GUI](AI%20powered%20Resume%20Ranker/screenshots/image3.png)
+![GUI](AI%20powered%20Resume%20Ranker/screenshots/image4.png)
+![GUI](AI%20powered%20Resume%20Ranker/screenshots/image5.png)
+![GUI](AI%20powered%20Resume%20Ranker/screenshots/image6.png)
+![GUI](AI%20powered%20Resume%20Ranker/screenshots/image7.png)
+![GUI](AI%20powered%20Resume%20Ranker/screenshots/image8.png)
+![GUI](AI%20powered%20Resume%20Ranker/screenshots/image9.png)
 
 
 
@@ -98,10 +98,10 @@ Below → Poor
 
 A Deep Learning application that detects plant diseases from leaf images using a Convolutional Neural Network (CNN). The trained model is deployed with Streamlit for real-time predictions.
 
-![GUI](Plant Disease Prediction/screenshots/image.png)
-![GUI](Plant Disease Prediction/screenshots/image1.png)
-![GUI](Plant Disease Prediction/screenshots/image2.png)
-![GUI](Plant Disease Prediction/screenshots/image3.png)
+![GUI](Plant%20Disease%20Prediction/screenshots/image.png)
+![GUI](Plant%20Disease%20Prediction/screenshots/image1.png)
+![GUI](Plant%20Disease%20Prediction/screenshots/image2.png)
+![GUI](Plant%20Disease%20Prediction/screenshots/image3.png)
 ##  Features
 
 -  Plant disease detection from leaf images
